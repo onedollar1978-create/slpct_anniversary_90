@@ -4,6 +4,7 @@
 
 ## 瀏覽網站
 
+- **線上預覽**：<https://onedollar1978-create.github.io/slpct_anniversary_90/>（GitHub Pages 啟用並完成發布後可瀏覽）
 - [特刊首頁](dist/index.html)：年代封面、精選故事、典藏搜尋與影像入口。
 - [九十週年編年史](dist/archive/index.html)：保存的原站編年史首頁與導覽。
 - [典藏內容清冊](dist/archive/catalog.html)：依清冊瀏覽收錄頁面。
@@ -57,6 +58,8 @@ GitHub Pages 可直接發布 `dist/`，不需要額外建置流程：
 2. 在 **Build and deployment** 選擇 **Deploy from a branch**。
 3. 選擇 `main` 分支與 `/dist` 資料夾，儲存設定。
 4. 等待 Pages 發布完成，再由同一設定頁開啟網站連結。
+
+預計預覽網址：<https://onedollar1978-create.github.io/slpct_anniversary_90/>。若此網址尚未開啟，請先完成上述 Pages 設定並等待部署完成。
 
 網站內部連結採相對路徑，可部署在 GitHub Pages 的專案子目錄。
 
